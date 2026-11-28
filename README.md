@@ -2,6 +2,8 @@
 
 A production-ready personal finance & expense tracking application built around an **interactive monthly calendar**, powered by **React, TypeScript, Vite, Tailwind CSS, Recharts, Supabase (Auth + PostgreSQL + RLS)**, and deployable directly from GitHub to **Netlify** with zero separate backend servers.
 
+**Live Demo:** Check out the working application at [https://ledger-calender.netlify.app/](https://ledger-calender.netlify.app/)
+
 ---
 
 ## Features
