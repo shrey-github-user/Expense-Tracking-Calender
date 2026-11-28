@@ -1,0 +1,92 @@
+import {
+  ArrowLeftRight,
+  Briefcase,
+  Building2,
+  Car,
+  CreditCard,
+  Film,
+  Fuel,
+  GraduationCap,
+  HeartPulse,
+  Home,
+  Landmark,
+  Laptop,
+  Layers,
+  Percent,
+  PiggyBank,
+  PlusCircle,
+  Repeat,
+  RotateCcw,
+  ShoppingBag,
+  ShoppingBasket,
+  Smartphone,
+  Sparkles,
+  Tag,
+  Utensils,
+  Wallet,
+  Zap,
+} from 'lucide-react';
+
+const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
+  utensils: Utensils,
+  'shopping-basket': ShoppingBasket,
+  car: Car,
+  fuel: Fuel,
+  'shopping-bag': ShoppingBag,
+  film: Film,
+  zap: Zap,
+  home: Home,
+  'heart-pulse': HeartPulse,
+  'graduation-cap': GraduationCap,
+  repeat: Repeat,
+  sparkles: Sparkles,
+  layers: Layers,
+  briefcase: Briefcase,
+  laptop: Laptop,
+  'building-2': Building2,
+  percent: Percent,
+  'rotate-ccw': RotateCcw,
+  'plus-circle': PlusCircle,
+  'arrow-left-right': ArrowLeftRight,
+  tag: Tag,
+  wallet: Wallet,
+  landmark: Landmark,
+  smartphone: Smartphone,
+  'piggy-bank': PiggyBank,
+  'credit-card': CreditCard,
+};
+
+export const AVAILABLE_CATEGORY_ICONS = [
+  'utensils',
+  'shopping-basket',
+  'car',
+  'fuel',
+  'shopping-bag',
+  'film',
+  'zap',
+  'home',
+  'heart-pulse',
+  'graduation-cap',
+  'repeat',
+  'sparkles',
+  'layers',
+  'briefcase',
+  'laptop',
+  'building-2',
+  'percent',
+  'rotate-ccw',
+  'plus-circle',
+  'tag',
+  'wallet',
+];
+
+export function CategoryIcon({
+  name,
+  className = 'h-4 w-4',
+}: {
+  name?: string | null;
+  className?: string;
+}) {
+  const Icon = (name && ICON_MAP[name]) || Tag;
+  return <Icon className={className} />;
+}
